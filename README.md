@@ -1,5 +1,13 @@
 # Livestock Disease Prediction and Risk Assessment System
 
+## Live Application
+
+**Try the deployed application here:**
+
+[Launch Livestock Disease Prediction App](https://ai-ml-capstone-projecttechcrush-g2dnzt3tvxhnssmjr5zisu.streamlit.app/)
+
+The application is publicly accessible through Streamlit Community Cloud.
+
 ## Project Overview
 
 This project is a machine learning-based application designed to predict livestock diseases, assess disease severity, and provide management recommendations based on selected animal characteristics and reported symptoms.
@@ -60,7 +68,7 @@ git clone https://github.com/ayobami4/AI-ML-Capstone-Project_TechCrush.git
 2. Navigate into the project directory:
 
 ```bash
-cd livestock-disease-prediction
+cd AI-ML-Capstone-Project_TechCrush
 ```
 
 3. Install the dependencies:
@@ -81,7 +89,7 @@ This application is an educational machine learning project and is not a clinica
 
 - Predictions are based on the patterns and labels in the dataset used for training.
 - The dataset does not specify the measurement units for animal age and body temperature.
-- Predicted disease confidence represents the model's confidence in its selected class, not the probability that an animal has the disease.
+- Predicted disease confidence represents the model's confidence in its selected class, not the probability that the disease is present.
 - Disease severity and management recommendations require independent veterinary assessment.
 - The model's predictions and recommendations should not replace professional veterinary diagnosis or treatment.
 
